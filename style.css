@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    padding: 40px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.resume-card {
+    background-color: white;
+    width: 100%;
+    max-width: 850px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Header Gradient */
+.top-area {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.top-area h1 { font-size: 34px; margin-bottom: 5px; }
+.top-area .role { font-size: 18px; margin-bottom: 10px; }
+.top-area .contact a { color: white; text-decoration: underline; }
+
+/* Section Wrappers & Dividers */
+.section-wrapper {
+    padding: 25px 40px;
+    border-bottom: 1px solid #e0e0e0; /* The thin separator line */
+}
+
+/* The Big Line Under Section Names */
+.title {
+    color: #008080;
+    font-size: 22px;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #008080; /* This creates the full-width teal line */
+    width: 100%; /* Ensures it stretches all the way across */
+}
+
+.objective-text { color: #444; line-height: 1.6; }
+
+/* Education Table */
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table-header {
+    background-color: #008080;
+    color: white;
+    text-align: left;
+}
+
+.edu-table th, .edu-table td {
+    padding: 12px;
+    border: 1px solid #eee;
+}
+
+.gray-bg { background-color: #fcfcfc; }
+
+/* Experience Boxes */
+.job-box {
+    background-color: #f4f7f6;
+    border-left: 5px solid #008080;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 0 4px 4px 0;
+}
+
+.job-box h3 { color: #008080; font-size: 18px; }
+.job-box .sub-text { font-weight: bold; color: #666; font-size: 13px; margin: 5px 0; }
+.job-box ul { margin-left: 20px; font-size: 14px; color: #333; }
+
+/* Skills Section */
+.skills-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-flex span {
+    background-color: #008080;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer-bar {
+    background-color: #008080;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
